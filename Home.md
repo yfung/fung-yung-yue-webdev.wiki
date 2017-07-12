@@ -1,8 +1,8 @@
-#Web Dev Home Page Summer II
+Web Dev Home Page Summer II
 
-##NAME: Yung-Yue Fung
+NAME: Yung-Yue Fung
 
-###Occupation: Senior Computer Science Major at Northeastern University
+Occupation: Senior Computer Science Major at Northeastern University
 
 Heroku App: https://fung-yungyue-webdev.herokuapp.com/
 Project: https://fung-yung-yue-webdev.herokuapp.com/project/index.html
