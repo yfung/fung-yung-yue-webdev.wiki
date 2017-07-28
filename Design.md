@@ -1,1 +1,1 @@
-[[UML SPOTIFY DIAGRAM.jpg]]
+[[UML_DIAGRAM.jpg]]
