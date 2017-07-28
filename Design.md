@@ -1,1 +1,1 @@
-[[UML_DIAGRAM.jpg]]
+![](UML_DIAGRAM.jpg)
