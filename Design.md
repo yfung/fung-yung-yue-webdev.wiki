@@ -1,1 +1,1 @@
-![](fung-yung-yue-webdev/UML_DIAGRAM.jpg)
+[[https://github.com/yfung/fung-yung-yue-webdev/blob/master/UML_DIAGRAM.jpg]]
