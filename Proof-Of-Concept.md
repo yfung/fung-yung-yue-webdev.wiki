@@ -1,0 +1,2 @@
+While running a local environment, navigate to http://localhost:3000/test/#!
+Search by a song name or an mbid (which you can retrieve from clicking on a song, navigating to it's detail page, and grabbing the id listed.
