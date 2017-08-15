@@ -1,4 +1,5 @@
 i. User to user relations: a user can follow other users.
-ii. User to domain objects: a user can create playlists and add songs via the api to them. Users can also follow playlists to view them in their followed playlists.
+Login as a user, go to community and click on a user. If you click on yourself the follow button won't render.
+You can follow another user if you have not, otherwise it will show unfollow and clicking it will remove them from your follower list (as seen in your profile). Note that the current user tracking uses rootScope so refreshing the page will remove the button visibility functionality, meaning you can't do either until you login again, which sets the scope to user.
 
---> Yet to be implemented.
+ii. User to domain objects: a user can create playlists and add songs via the api to them. Users can also follow playlists to view them in their followed playlists. Once logged in, click on playlists to create a playlist. You can then navigate to the song search page, which uses the api, from the playlist page or the profile page. You can search songs and then add them to the playlist you like, as well as view the song details. From the playlist page you can also remove the songs from the playlist.
