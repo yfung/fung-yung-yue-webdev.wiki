@@ -1,0 +1,11 @@
+i. User to user relations: a user can follow other users. Login as a user, go to community and click on a user. If you click on yourself the follow button won't render. You can follow another user if you have not, otherwise it will show unfollow and clicking it will remove them from your follower list (as seen in your profile). Admins can also remove other users.
+
+ii. User to domain objects: a user can create playlists and add songs via the api to them. Users can also follow playlists to view them in their followed playlists. Once logged in, click on playlists to create a playlist. You can then navigate to the song search page, which uses the api, from the playlist page or the profile page. You can search songs and then add them to the playlist you like, as well as view the song details. From the playlist page you can also remove the songs from the playlist. As an admin, you can navigate to all playlists with their id and edit their properties and remove songs. They can not however, add songs to playlists that aren't their own.
+
+iii. Domain to domain objects: By using the lastFM api, users can search for songs, view the song details, then add them to their existing playlists. This can be done by creating a playlist through the my playlists tab, then navigating to the find music tab. After searching, you can click on the table of songs to navigate to a song you like. In the song page, you can then add the song to the playlist of your choice.
+
+iv. To use the lastFM api, simply click on the find music tab. From there, you can search the API by song title or ID with the checkbox.
+
+v. To see a song details, simply click on the find music tab. You can then search for a song and click on the title in the table to view the track details, album art, and wikipedia description.
+
+vi. To view a community members details, playlists, and followers/who they follow. Simply navigate to the community tab. This shows a list of all members, and is where an admin can delete users as well. From there, you can click on any of the users to view their public profile, who they follow, who follows them, and their playlists. You can then navigate to any of the users there or view their playlists without an option to edit them unless you are an admin or the playlist owner.
